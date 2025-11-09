@@ -27,6 +27,10 @@ public class ModTags {
     public static class Items {
 
         public static final TagKey<Item>FUEL_ITEMS = createTag("fuel");
+        public static final TagKey<Item> ALUMINIUM_REPAIRABLE = createTag("aluminium_repairable");
+        public static final TagKey<Item> SILVER_REPAIRABLE = createTag("silver_repairable");
+        public static final TagKey<Item> TECHNETIUM_REPAIRABLE = createTag("technetium_repairable");
+        public static final TagKey<Item> TITANIUM_REPAIRABLE = createTag("titanium_repairable");
 
         private static TagKey<Item> createTag(String name){
             return ItemTags.create(ResourceLocation.fromNamespaceAndPath(MegalosAIO.MOD_ID, name));

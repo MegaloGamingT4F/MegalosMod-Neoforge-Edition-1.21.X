@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "horse_body": [
+      {
+        "texture": "megalosaio:silver_horse"
+      }
+    ],
+    "humanoid": [
+      {
+        "texture": "megalosaio:silver_humanoid"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "megalosaio:silver_humanoid_leggings"
+      }
+    ]
+  }
+}

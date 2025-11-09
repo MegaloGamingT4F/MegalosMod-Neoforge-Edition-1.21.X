@@ -12,6 +12,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.network.protocol.Packet;
 import net.minecraft.network.protocol.game.ClientGamePacketListener;
 import net.minecraft.network.protocol.game.ClientboundBlockEntityDataPacket;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.Containers;
 import net.minecraft.world.MenuProvider;
 import net.minecraft.world.SimpleContainer;
@@ -159,7 +160,7 @@ public class MetallurgicFurnaceBlockEntity extends BlockEntity implements MenuPr
     }
 
     private Optional<RecipeHolder<MetallurgicFurnaceRecipe>> getCurrentRecipe(){
-        return this.level.getRecipeManager()
+        return ((ServerLevel)this.level).recipeAccess()
                 .getRecipeFor(ModRecipes.METALLURGIC_FURNACE_TYPE.get(), new MetallurgicFurnaceRecipeInput(itemHandler.getStackInSlot(INPUT_SLOT_1)),level);
     }
 

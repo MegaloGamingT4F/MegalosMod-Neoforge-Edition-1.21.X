@@ -7,14 +7,10 @@ import net.minecraft.core.NonNullList;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.crafting.Ingredient;
-import net.minecraft.world.item.crafting.Recipe;
-import net.minecraft.world.item.crafting.RecipeSerializer;
-import net.minecraft.world.item.crafting.RecipeType;
+import net.minecraft.world.item.crafting.*;
 import net.minecraft.world.level.Level;
 
 public record MetallurgicFurnaceRecipe(Ingredient inputItem, ItemStack output) implements Recipe<MetallurgicFurnaceRecipeInput> {
-    @Override
     public NonNullList<Ingredient> getIngredients(){
         NonNullList<Ingredient> list = NonNullList.create();
         list.add(inputItem);
@@ -35,28 +31,28 @@ public record MetallurgicFurnaceRecipe(Ingredient inputItem, ItemStack output) i
     }
 
     @Override
-    public boolean canCraftInDimensions(int i, int i1) {
-        return true;
-    }
-
-    @Override
-    public ItemStack getResultItem(HolderLookup.Provider provider) {
-        return output;
-    }
-
-    @Override
-    public RecipeSerializer<?> getSerializer() {
+    public RecipeSerializer<? extends Recipe<MetallurgicFurnaceRecipeInput>> getSerializer() {
         return ModRecipes.METALLURGIC_FURNACE_SERIALIZER.get();
     }
 
     @Override
-    public RecipeType<?> getType() {
+    public RecipeType<? extends Recipe<MetallurgicFurnaceRecipeInput>> getType() {
         return ModRecipes.METALLURGIC_FURNACE_TYPE.get();
+    }
+
+    @Override
+    public PlacementInfo placementInfo() {
+        return PlacementInfo.create(inputItem);
+    }
+
+    @Override
+    public RecipeBookCategory recipeBookCategory() {
+        return RecipeBookCategories.CRAFTING_MISC;
     }
 
     public static class Serializer implements RecipeSerializer<MetallurgicFurnaceRecipe> {
         public static final MapCodec<MetallurgicFurnaceRecipe> CODEC = RecordCodecBuilder.mapCodec(inst -> inst.group(
-                Ingredient.CODEC_NONEMPTY.fieldOf("ingredient").forGetter(MetallurgicFurnaceRecipe::inputItem),
+                Ingredient.CODEC.fieldOf("ingredient").forGetter(MetallurgicFurnaceRecipe::inputItem),
                 ItemStack.CODEC.fieldOf("result").forGetter(MetallurgicFurnaceRecipe::output)
         ).apply(inst, MetallurgicFurnaceRecipe::new));
 

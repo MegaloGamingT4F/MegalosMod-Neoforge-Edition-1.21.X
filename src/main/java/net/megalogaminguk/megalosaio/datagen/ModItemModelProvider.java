@@ -8,8 +8,8 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.packs.PackType;
 import net.minecraft.world.item.ArmorItem;
-import net.minecraft.world.item.armortrim.TrimMaterial;
-import net.minecraft.world.item.armortrim.TrimMaterials;
+import net.minecraft.world.item.equipment.trim.TrimMaterial;
+import net.minecraft.world.item.equipment.trim.TrimMaterials;
 import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.client.model.generators.ItemModelBuilder;
 import net.neoforged.neoforge.client.model.generators.ItemModelProvider;
@@ -1041,80 +1041,80 @@ public class ModItemModelProvider extends ItemModelProvider {
         basicItem(ModItems.TRINIDAD_SCORPION_CHILLI_SEEDS.get());
 
         //Gastronomy - Meat Carcass
-        basicItem(ModItems.BEEF_CARCASS.get());
-        basicItem(ModItems.MUTTON_CARCASS.get());
-        basicItem(ModItems.PORK_CARCASS.get());
-        basicItem(ModItems.HORSE_CARCASS.get());
-        basicItem(ModItems.FROG_CARCASS.get());
-        basicItem(ModItems.GOAT_CARCASS.get());
-        basicItem(ModItems.SQUID_CARCASS.get());
-        basicItem(ModItems.TURTLE_CARCASS.get());
+        basicItem(ModItems.RAW_BEEF_CARCASS.get());
+        basicItem(ModItems.RAW_MUTTON_CARCASS.get());
+        basicItem(ModItems.RAW_PORK_CARCASS.get());
+        basicItem(ModItems.RAW_HORSE_CARCASS.get());
+        basicItem(ModItems.RAW_FROG_CARCASS.get());
+        basicItem(ModItems.RAW_GOAT_CARCASS.get());
+        basicItem(ModItems.RAW_SQUID_CARCASS.get());
+        basicItem(ModItems.RAW_TURTLE_CARCASS.get());
 
         //Beef
-        basicItem(ModItems.BEEF_CHUCK.get());
-        basicItem(ModItems.BEEF_RIB.get());
-        basicItem(ModItems.BEEF_LOIN.get());
-        basicItem(ModItems.BEEF_ROUND.get());
-        basicItem(ModItems.BEEF_FLANK.get());
-        basicItem(ModItems.BEEF_PLATE.get());
-        basicItem(ModItems.BEEF_BRISKET.get());
-        basicItem(ModItems.BEEF_SHANK.get());
+        basicItem(ModItems.RAW_BEEF_CHUCK.get());
+        basicItem(ModItems.RAW_BEEF_RIB.get());
+        basicItem(ModItems.RAW_BEEF_LOIN.get());
+        basicItem(ModItems.RAW_BEEF_ROUND.get());
+        basicItem(ModItems.RAW_BEEF_FLANK.get());
+        basicItem(ModItems.RAW_BEEF_PLATE.get());
+        basicItem(ModItems.RAW_BEEF_BRISKET.get());
+        basicItem(ModItems.RAW_BEEF_SHANK.get());
 
         //Mutton
-        basicItem(ModItems.MUTTON_NECK.get());
-        basicItem(ModItems.MUTTON_SHOULDER.get());
-        basicItem(ModItems.MUTTON_LOIN.get());
-        basicItem(ModItems.MUTTON_LEG.get());
-        basicItem(ModItems.MUTTON_BREAST.get());
-        basicItem(ModItems.MUTTON_SHANK.get());
+        basicItem(ModItems.RAW_MUTTON_NECK.get());
+        basicItem(ModItems.RAW_MUTTON_SHOULDER.get());
+        basicItem(ModItems.RAW_MUTTON_LOIN.get());
+        basicItem(ModItems.RAW_MUTTON_LEG.get());
+        basicItem(ModItems.RAW_MUTTON_BREAST.get());
+        basicItem(ModItems.RAW_MUTTON_SHANK.get());
 
         //Pork
-        basicItem(ModItems.PORK_SHOULDER.get());
-        basicItem(ModItems.PORK_LOIN.get());
-        basicItem(ModItems.PORK_BELLY.get());
-        basicItem(ModItems.PORK_LEG.get());
+        basicItem(ModItems.RAW_PORK_SHOULDER.get());
+        basicItem(ModItems.RAW_PORK_LOIN.get());
+        basicItem(ModItems.RAW_PORK_BELLY.get());
+        basicItem(ModItems.RAW_PORK_LEG.get());
 
         //Chicken
-        basicItem(ModItems.CHICKEN_LEG.get());
-        basicItem(ModItems.CHICKEN_BREAST.get());
-        basicItem(ModItems.CHICKEN_WING.get());
-        basicItem(ModItems.CHICKEN_THIGH.get());
-        basicItem(ModItems.CHICKEN_DRUMSTICK.get());
+        basicItem(ModItems.RAW_CHICKEN_LEG.get());
+        basicItem(ModItems.RAW_CHICKEN_BREAST.get());
+        basicItem(ModItems.RAW_CHICKEN_WING.get());
+        basicItem(ModItems.RAW_CHICKEN_THIGH.get());
+        basicItem(ModItems.RAW_CHICKEN_DRUMSTICK.get());
 
         //Horse
-        basicItem(ModItems.HORSE_SHOULDER.get());
-        basicItem(ModItems.HORSE_BREAST.get());
-        basicItem(ModItems.HORSE_RIB.get());
-        basicItem(ModItems.HORSE_PLATE.get());
-        basicItem(ModItems.HORSE_LOIN.get());
-        basicItem(ModItems.HORSE_FLANK.get());
-        basicItem(ModItems.HORSE_RUMP.get());
-        basicItem(ModItems.HORSE_ROUND.get());
-        basicItem(ModItems.HORSE_LEG.get());
+        basicItem(ModItems.RAW_HORSE_SHOULDER.get());
+        basicItem(ModItems.RAW_HORSE_BREAST.get());
+        basicItem(ModItems.RAW_HORSE_RIB.get());
+        basicItem(ModItems.RAW_HORSE_PLATE.get());
+        basicItem(ModItems.RAW_HORSE_LOIN.get());
+        basicItem(ModItems.RAW_HORSE_FLANK.get());
+        basicItem(ModItems.RAW_HORSE_RUMP.get());
+        basicItem(ModItems.RAW_HORSE_ROUND.get());
+        basicItem(ModItems.RAW_HORSE_LEG.get());
 
         //Frog
-        basicItem(ModItems.FROG_LEGS.get());
+        basicItem(ModItems.RAW_FROG_LEGS.get());
 
         //Frog
-        basicItem(ModItems.GOAT_NECK.get());
-        basicItem(ModItems.GOAT_SHOULDER.get());
-        basicItem(ModItems.GOAT_BREAST.get());
-        basicItem(ModItems.GOAT_RACK.get());
-        basicItem(ModItems.GOAT_SHANK.get());
-        basicItem(ModItems.GOAT_LOIN.get());
-        basicItem(ModItems.GOAT_FLANK.get());
-        basicItem(ModItems.GOAT_LEG.get());
+        basicItem(ModItems.RAW_GOAT_NECK.get());
+        basicItem(ModItems.RAW_GOAT_SHOULDER.get());
+        basicItem(ModItems.RAW_GOAT_BREAST.get());
+        basicItem(ModItems.RAW_GOAT_RACK.get());
+        basicItem(ModItems.RAW_GOAT_SHANK.get());
+        basicItem(ModItems.RAW_GOAT_LOIN.get());
+        basicItem(ModItems.RAW_GOAT_FLANK.get());
+        basicItem(ModItems.RAW_GOAT_LEG.get());
 
         //Squid
-        basicItem(ModItems.SQUID_MANTLE.get());
-        basicItem(ModItems.SQUID_TENTACLES.get());
-        basicItem(ModItems.SQUID_INK.get());
+        basicItem(ModItems.RAW_SQUID_MANTLE.get());
+        basicItem(ModItems.RAW_SQUID_TENTACLES.get());
+        basicItem(ModItems.RAW_SQUID_INK.get());
 
         //Turtle
-        basicItem(ModItems.TURTLE_NECK.get());
-        basicItem(ModItems.TURTLE_BACK.get());
-        basicItem(ModItems.TURTLE_LEG.get());
-        basicItem(ModItems.TURTLE_TAIL.get());
+        basicItem(ModItems.RAW_TURTLE_NECK.get());
+        basicItem(ModItems.RAW_TURTLE_BACK.get());
+        basicItem(ModItems.RAW_TURTLE_LEG.get());
+        basicItem(ModItems.RAW_TURTLE_TAIL.get());
 
         //Cooked Beef
         basicItem(ModItems.COOKED_BEEF_CHUCK.get());
@@ -1229,13 +1229,16 @@ public class ModItemModelProvider extends ItemModelProvider {
             trimMaterials.forEach((trimMaterial, value) -> {
                 float trimValue = value;
 
-                String armorType = switch (armorItem.getEquipmentSlot()) {
-                    case HEAD -> "helmet";
-                    case CHEST -> "chestplate";
-                    case LEGS -> "leggings";
-                    case FEET -> "boots";
-                    default -> "";
-                };
+                String armorType = "";
+                if(armorItem.toString().contains("helmet")) {
+                    armorType = "helmet";
+                } else if(armorItem.toString().contains("chestplate")) {
+                    armorType = "chestplate";
+                } else if(armorItem.toString().contains("leggings")) {
+                    armorType = "leggings";
+                } else if(armorItem.toString().contains("boots")) {
+                    armorType = "boots";
+                }
 
                 String armorItemPath = armorItem.toString();
                 String trimPath = "trims/items/" + armorType + "_trim_" + trimMaterial.location().getPath();

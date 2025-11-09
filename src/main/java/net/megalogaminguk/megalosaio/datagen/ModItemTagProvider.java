@@ -25,6 +25,18 @@ public class ModItemTagProvider extends ItemTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.Provider provider) {
+        tag(ModTags.Items.ALUMINIUM_REPAIRABLE)
+                .add(ModItems.ALUMINIUM_INGOT.get());
+
+        tag(ModTags.Items.SILVER_REPAIRABLE)
+                .add(ModItems.SILVER_INGOT.get());
+
+        tag(ModTags.Items.TECHNETIUM_REPAIRABLE)
+                .add(ModItems.TECHNETIUM_INGOT.get());
+
+        tag(ModTags.Items.TITANIUM_REPAIRABLE)
+                .add(ModItems.TITANIUM_INGOT.get());
+
         tag(ItemTags.SWORDS)
                 .add(ModItems.ALUMINIUM_SWORD.get())
                 .add(ModItems.SILVER_SWORD.get())

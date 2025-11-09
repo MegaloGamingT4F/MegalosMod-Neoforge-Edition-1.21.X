@@ -22,41 +22,41 @@ public class ModGlobalLootProvider extends GlobalLootModifierProvider {
         this.add("beef_carcass_from_cow_drops",
                 new AddItemModifier(new LootItemCondition[] {
                         new LootTableIdCondition.Builder(ResourceLocation.withDefaultNamespace("entities/cow")).build()
-                }, ModItems.BEEF_CARCASS.get()));
+                }, ModItems.RAW_BEEF_CARCASS.get()));
 
         this.add("mutton_carcass_from_sheep_drops",
                 new AddItemModifier(new LootItemCondition[] {
                         new LootTableIdCondition.Builder(ResourceLocation.withDefaultNamespace("entities/sheep")).build()
-                }, ModItems.MUTTON_CARCASS.get()));
+                }, ModItems.RAW_MUTTON_CARCASS.get()));
 
         this.add("pork_carcass_from_pig_drops",
                 new AddItemModifier(new LootItemCondition[] {
                         new LootTableIdCondition.Builder(ResourceLocation.withDefaultNamespace("entities/pig")).build()
-                }, ModItems.PORK_CARCASS.get()));
+                }, ModItems.RAW_PORK_CARCASS.get()));
 
         this.add("horse_carcass_from_horse_drops",
                 new AddItemModifier(new LootItemCondition[] {
                         new LootTableIdCondition.Builder(ResourceLocation.withDefaultNamespace("entities/horse")).build()
-                }, ModItems.HORSE_CARCASS.get()));
+                }, ModItems.RAW_HORSE_CARCASS.get()));
 
         this.add("frog_carcass_from_frog_drops",
                 new AddItemModifier(new LootItemCondition[] {
                         new LootTableIdCondition.Builder(ResourceLocation.withDefaultNamespace("entities/frog")).build()
-                }, ModItems.FROG_CARCASS.get()));
+                }, ModItems.RAW_FROG_CARCASS.get()));
 
         this.add("goat_carcass_from_goat_drops",
                 new AddItemModifier(new LootItemCondition[] {
                         new LootTableIdCondition.Builder(ResourceLocation.withDefaultNamespace("entities/goat")).build()
-                }, ModItems.GOAT_CARCASS.get()));
+                }, ModItems.RAW_GOAT_CARCASS.get()));
 
         this.add("squid_carcass_from_squid_drops",
                 new AddItemModifier(new LootItemCondition[] {
                         new LootTableIdCondition.Builder(ResourceLocation.withDefaultNamespace("entities/squid")).build()
-                }, ModItems.SQUID_CARCASS.get()));
+                }, ModItems.RAW_SQUID_CARCASS.get()));
 
         this.add("turtle_carcass_from_turtle_drops",
                 new AddItemModifier(new LootItemCondition[] {
                         new LootTableIdCondition.Builder(ResourceLocation.withDefaultNamespace("entities/turtle")).build()
-                }, ModItems.TURTLE_CARCASS.get()));
+                }, ModItems.RAW_TURTLE_CARCASS.get()));
     }
 }

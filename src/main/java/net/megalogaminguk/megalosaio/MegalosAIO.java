@@ -55,7 +55,6 @@ public class MegalosAIO
         modEventBus.addListener(this::addCreative);
 
         //Config
-        modContainer.registerConfig(ModConfig.Type.COMMON, net.megalogaminguk.megalosaio.Config.SPEC);
     }
 
     private void commonSetup(final FMLCommonSetupEvent event) {

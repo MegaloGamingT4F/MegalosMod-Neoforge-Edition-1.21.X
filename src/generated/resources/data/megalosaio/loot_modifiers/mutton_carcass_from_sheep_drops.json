@@ -6,5 +6,5 @@
       "loot_table_id": "minecraft:entities/sheep"
     }
   ],
-  "item": "megalosaio:mutton_carcass"
+  "item": "megalosaio:raw_mutton_carcass"
 }

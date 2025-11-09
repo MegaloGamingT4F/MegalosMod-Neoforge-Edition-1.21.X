@@ -3,9 +3,7 @@
   "category": "redstone",
   "group": "ebony",
   "key": {
-    "#": {
-      "item": "megalosaio:ebony_planks"
-    }
+    "#": "megalosaio:ebony_planks"
   },
   "pattern": [
     "###",

@@ -1,5 +1,9 @@
-// 1.21.1	2025-09-25T18:28:52.1817617	Tags for minecraft:item mod id megalosaio
+// 1.21.3	2025-11-09T16:26:06.0231258	Tags for minecraft:item mod id megalosaio
+eaaa061065cfeab2a2ca24a1895b7095c5568964 data/megalosaio/tags/item/aluminium_repairable.json
 b6476034bd093756ca2ce9f27f7313de62fc1bea data/megalosaio/tags/item/fuel.json
+5ec5bbc80bc00c9f26b3bb26ca2368bccec4623f data/megalosaio/tags/item/silver_repairable.json
+fe61b4a5c593845fac70849aad8f4c5ca85fd932 data/megalosaio/tags/item/technetium_repairable.json
+dd0c54533e3aa968fa07489f6a4fe4c3f402d2e7 data/megalosaio/tags/item/titanium_repairable.json
 65a88664741e8d6324b7dce8ac62afa6db86e394 data/minecraft/tags/item/axes.json
 ddc7196f64fd69afb2be15c86e73da74fe788497 data/minecraft/tags/item/hoes.json
 c5faf373f81d3274171c1416bbd4de4062b15052 data/minecraft/tags/item/logs_that_burn.json

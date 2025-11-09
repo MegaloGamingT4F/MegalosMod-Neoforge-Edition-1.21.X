@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "redstone",
   "key": {
-    "#": {
-      "item": "megalosaio:black_ash_planks"
-    }
+    "#": "megalosaio:black_ash_planks"
   },
   "pattern": [
     "##"

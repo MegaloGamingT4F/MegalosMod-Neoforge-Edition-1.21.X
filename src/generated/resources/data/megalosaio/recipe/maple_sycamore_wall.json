@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "B": {
-      "item": "megalosaio:maple_sycamore_planks"
-    }
+    "B": "megalosaio:maple_sycamore_planks"
   },
   "pattern": [
     " B ",

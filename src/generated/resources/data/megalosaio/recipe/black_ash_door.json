@@ -3,9 +3,7 @@
   "category": "redstone",
   "group": "black_ash",
   "key": {
-    "#": {
-      "item": "megalosaio:black_ash_planks"
-    }
+    "#": "megalosaio:black_ash_planks"
   },
   "pattern": [
     "##",

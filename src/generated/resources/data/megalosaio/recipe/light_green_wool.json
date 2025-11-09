@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "minecraft:white_wool"
-    },
-    {
-      "item": "minecraft:white_dye"
-    },
-    {
-      "item": "minecraft:green_dye"
-    }
+    "minecraft:white_wool",
+    "minecraft:white_dye",
+    "minecraft:green_dye"
   ],
   "result": {
     "count": 1,

@@ -3,12 +3,8 @@
   "category": "misc",
   "group": "ebony",
   "key": {
-    "#": {
-      "item": "minecraft:stick"
-    },
-    "W": {
-      "item": "megalosaio:ebony_planks"
-    }
+    "#": "minecraft:stick",
+    "W": "megalosaio:ebony_planks"
   },
   "pattern": [
     "W#W",

@@ -1,73 +1,57 @@
 package net.megalogaminguk.megalosaio.item;
 
 import net.megalogaminguk.megalosaio.MegalosAIO;
+import net.megalogaminguk.megalosaio.util.ModTags;
 import net.minecraft.Util;
-import net.minecraft.core.Holder;
-import net.minecraft.core.Registry;
-import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
-import net.minecraft.world.item.ArmorItem;
-import net.minecraft.world.item.ArmorMaterial;
-import net.minecraft.world.item.Item;
-import net.minecraft.world.item.crafting.Ingredient;
+import net.minecraft.world.item.equipment.ArmorMaterial;
+import net.minecraft.world.item.equipment.ArmorType;
 
 import java.util.EnumMap;
-import java.util.List;
-import java.util.function.Supplier;
 
 public class ModArmorMaterials {
-    public static final Holder<ArmorMaterial> ALUMINIUM_ARMOR_MATERIAL = register("aluminium",
-            Util.make(new EnumMap<>(ArmorItem.Type.class),attribute -> {
-                attribute.put(ArmorItem.Type.BOOTS, 5);
-                attribute.put(ArmorItem.Type.LEGGINGS, 7);
-                attribute.put(ArmorItem.Type.CHESTPLATE, 9);
-                attribute.put(ArmorItem.Type.HELMET, 5);
-                attribute.put(ArmorItem.Type.BODY, 11);
-            }), 9, 4f, 0.1f, () -> ModItems.ALUMINIUM_INGOT.get());
+    public static final ArmorMaterial ALUMINIUM_ARMOR_MATERIAL = new ArmorMaterial( 1200,
+            Util.make(new EnumMap<>(ArmorType.class),attribute -> {
+                attribute.put(ArmorType.BOOTS, 5);
+                attribute.put(ArmorType.LEGGINGS, 7);
+                attribute.put(ArmorType.CHESTPLATE, 9);
+                attribute.put(ArmorType.HELMET, 5);
+                attribute.put(ArmorType.BODY, 11);
+            }), 9, SoundEvents.ARMOR_EQUIP_IRON,
+            2f, 0.1f, ModTags.Items.ALUMINIUM_REPAIRABLE, ResourceLocation.fromNamespaceAndPath(MegalosAIO.MOD_ID, "aluminium"));
 
-    public static final Holder<ArmorMaterial> SILVER_ARMOR_MATERIAL = register("silver", Util.make(new EnumMap<>(ArmorItem.Type.class),
+    public static final ArmorMaterial SILVER_ARMOR_MATERIAL = new ArmorMaterial( 1200,
+            Util.make(new EnumMap<>(ArmorType.class),
             attribute -> {
-                attribute.put(ArmorItem.Type.BOOTS, 5);
-                attribute.put(ArmorItem.Type.LEGGINGS, 7);
-                attribute.put(ArmorItem.Type.CHESTPLATE, 9);
-                attribute.put(ArmorItem.Type.HELMET, 5);
-                attribute.put(ArmorItem.Type.BODY, 11);
-            }), 15, 3f, 0.1f, () -> ModItems.SILVER_INGOT.get());
+                attribute.put(ArmorType.BOOTS, 5);
+                attribute.put(ArmorType.LEGGINGS, 7);
+                attribute.put(ArmorType.CHESTPLATE, 9);
+                attribute.put(ArmorType.HELMET, 5);
+                attribute.put(ArmorType.BODY, 11);
+            }), 15, SoundEvents.ARMOR_EQUIP_IRON,
+            3f, 0.1f, ModTags.Items.ALUMINIUM_REPAIRABLE, ResourceLocation.fromNamespaceAndPath(MegalosAIO.MOD_ID, "silver"));
 
-    public static final Holder<ArmorMaterial> TECHNETIUM_ARMOR_MATERIAL = register("technetium", Util.make(new EnumMap<>(ArmorItem.Type.class),
+    public static final ArmorMaterial TECHNETIUM_ARMOR_MATERIAL = new ArmorMaterial( 1200,
+            Util.make(new EnumMap<>(ArmorType.class),
             attribute -> {
-                attribute.put(ArmorItem.Type.BOOTS, 5);
-                attribute.put(ArmorItem.Type.LEGGINGS, 7);
-                attribute.put(ArmorItem.Type.CHESTPLATE, 9);
-                attribute.put(ArmorItem.Type.HELMET, 5);
-                attribute.put(ArmorItem.Type.BODY, 11);
-            }), 15, 3f, 0.1f, () -> ModItems.TECHNETIUM_INGOT.get());
+                attribute.put(ArmorType.BOOTS, 5);
+                attribute.put(ArmorType.LEGGINGS, 7);
+                attribute.put(ArmorType.CHESTPLATE, 9);
+                attribute.put(ArmorType.HELMET, 5);
+                attribute.put(ArmorType.BODY, 11);
+            }), 15, SoundEvents.ARMOR_EQUIP_IRON,
+            3f, 0.1f, ModTags.Items.ALUMINIUM_REPAIRABLE, ResourceLocation.fromNamespaceAndPath(MegalosAIO.MOD_ID, "technetium"));
 
-    public static final Holder<ArmorMaterial> TITANIUM_ARMOR_MATERIAL = register("titanium", Util.make(new EnumMap<>(ArmorItem.Type.class),
+    public static final ArmorMaterial TITANIUM_ARMOR_MATERIAL = new ArmorMaterial( 1200,
+            Util.make(new EnumMap<>(ArmorType.class),
             attribute -> {
-                attribute.put(ArmorItem.Type.BOOTS, 5);
-                attribute.put(ArmorItem.Type.LEGGINGS, 7);
-                attribute.put(ArmorItem.Type.CHESTPLATE, 9);
-                attribute.put(ArmorItem.Type.HELMET, 5);
-                attribute.put(ArmorItem.Type.BODY, 11);
-            }), 20, 4f, 0.1f, () -> ModItems.TITANIUM_INGOT.get());
-
-    private static Holder<ArmorMaterial> register(String name, EnumMap<ArmorItem.Type, Integer> typeProtection,
-                                                  int enchantability, float toughness, float knockbackResistance,
-                                                  Supplier<Item> ingredientItem) {
-        ResourceLocation location = ResourceLocation.fromNamespaceAndPath(MegalosAIO.MOD_ID, name);
-        Holder<SoundEvent> equipSound = SoundEvents.ARMOR_EQUIP_IRON;
-        Supplier<Ingredient> ingredient = ()-> Ingredient.of(ingredientItem.get());
-        List<ArmorMaterial.Layer> layers = List.of(new ArmorMaterial.Layer(location));
-
-        EnumMap<ArmorItem.Type, Integer> typeMap = new EnumMap<>(ArmorItem.Type.class);
-        for (ArmorItem.Type type : ArmorItem.Type.values()) {
-            typeMap.put(type, typeProtection.get(type));
-        }
-
-        return Registry.registerForHolder(BuiltInRegistries.ARMOR_MATERIAL, location,
-                new ArmorMaterial(typeProtection, enchantability, equipSound, ingredient, layers, toughness, knockbackResistance));
-    }
+                attribute.put(ArmorType.BOOTS, 5);
+                attribute.put(ArmorType.LEGGINGS, 7);
+                attribute.put(ArmorType.CHESTPLATE, 9);
+                attribute.put(ArmorType.HELMET, 5);
+                attribute.put(ArmorType.BODY, 11);
+            }), 20, SoundEvents.ARMOR_EQUIP_IRON,
+            4f, 0.1f, ModTags.Items.ALUMINIUM_REPAIRABLE, ResourceLocation.fromNamespaceAndPath(MegalosAIO.MOD_ID, "titanium"));
+    
 }

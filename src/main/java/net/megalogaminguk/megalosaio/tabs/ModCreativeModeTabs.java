@@ -1475,83 +1475,83 @@ public class ModCreativeModeTabs
                     }).build());
 
     public static final Supplier<CreativeModeTab> GASTRONOMY_TAB = CREATIVE_MODE_TAB.register("gastronomy_tab",
-            () -> CreativeModeTab.builder().icon(() -> new ItemStack(ModItems.BEEF_CARCASS.get()))
+            () -> CreativeModeTab.builder().icon(() -> new ItemStack(ModItems.RAW_BEEF_CARCASS.get()))
                     .withTabsBefore(ResourceLocation.fromNamespaceAndPath(MegalosAIO.MOD_ID, "technology_tab"))
                     .title(Component.translatable("creativetab.megalosaio.gastronomy_tab"))
                     .displayItems((itemDisplayParameters, output) -> {
                         //Beef
-                        output.accept(ModItems.BEEF_CARCASS.get());
-                        output.accept(ModItems.BEEF_BRISKET.get());
-                        output.accept(ModItems.BEEF_CHUCK.get());
-                        output.accept(ModItems.BEEF_FLANK.get());
-                        output.accept(ModItems.BEEF_LOIN.get());
-                        output.accept(ModItems.BEEF_PLATE.get());
-                        output.accept(ModItems.BEEF_RIB.get());
-                        output.accept(ModItems.BEEF_ROUND.get());
-                        output.accept(ModItems.BEEF_SHANK.get());
+                        output.accept(ModItems.RAW_BEEF_CARCASS.get());
+                        output.accept(ModItems.RAW_BEEF_BRISKET.get());
+                        output.accept(ModItems.RAW_BEEF_CHUCK.get());
+                        output.accept(ModItems.RAW_BEEF_FLANK.get());
+                        output.accept(ModItems.RAW_BEEF_LOIN.get());
+                        output.accept(ModItems.RAW_BEEF_PLATE.get());
+                        output.accept(ModItems.RAW_BEEF_RIB.get());
+                        output.accept(ModItems.RAW_BEEF_ROUND.get());
+                        output.accept(ModItems.RAW_BEEF_SHANK.get());
 
                         //Mutton
-                        output.accept(ModItems.MUTTON_CARCASS.get());
-                        output.accept(ModItems.MUTTON_BREAST.get());
-                        output.accept(ModItems.MUTTON_LEG.get());
-                        output.accept(ModItems.MUTTON_LOIN.get());
-                        output.accept(ModItems.MUTTON_NECK.get());
-                        output.accept(ModItems.MUTTON_SHANK.get());
-                        output.accept(ModItems.MUTTON_SHOULDER.get());
+                        output.accept(ModItems.RAW_MUTTON_CARCASS.get());
+                        output.accept(ModItems.RAW_MUTTON_BREAST.get());
+                        output.accept(ModItems.RAW_MUTTON_LEG.get());
+                        output.accept(ModItems.RAW_MUTTON_LOIN.get());
+                        output.accept(ModItems.RAW_MUTTON_NECK.get());
+                        output.accept(ModItems.RAW_MUTTON_SHANK.get());
+                        output.accept(ModItems.RAW_MUTTON_SHOULDER.get());
 
                         //Pork
-                        output.accept(ModItems.PORK_CARCASS.get());
-                        output.accept(ModItems.PORK_BELLY.get());
-                        output.accept(ModItems.PORK_LEG.get());
-                        output.accept(ModItems.PORK_LOIN.get());
-                        output.accept(ModItems.PORK_SHOULDER.get());
+                        output.accept(ModItems.RAW_PORK_CARCASS.get());
+                        output.accept(ModItems.RAW_PORK_BELLY.get());
+                        output.accept(ModItems.RAW_PORK_LEG.get());
+                        output.accept(ModItems.RAW_PORK_LOIN.get());
+                        output.accept(ModItems.RAW_PORK_SHOULDER.get());
 
                         //Chicken
-                        output.accept(ModItems.CHICKEN_LEG.get());
-                        output.accept(ModItems.CHICKEN_BREAST.get());
-                        output.accept(ModItems.CHICKEN_WING.get());
-                        output.accept(ModItems.CHICKEN_THIGH.get());
-                        output.accept(ModItems.CHICKEN_DRUMSTICK.get());
+                        output.accept(ModItems.RAW_CHICKEN_LEG.get());
+                        output.accept(ModItems.RAW_CHICKEN_BREAST.get());
+                        output.accept(ModItems.RAW_CHICKEN_WING.get());
+                        output.accept(ModItems.RAW_CHICKEN_THIGH.get());
+                        output.accept(ModItems.RAW_CHICKEN_DRUMSTICK.get());
 
                         //Horse
-                        output.accept(ModItems.HORSE_CARCASS.get());
-                        output.accept(ModItems.HORSE_BREAST.get());
-                        output.accept(ModItems.HORSE_FLANK.get());
-                        output.accept(ModItems.HORSE_LEG.get());
-                        output.accept(ModItems.HORSE_LOIN.get());
-                        output.accept(ModItems.HORSE_PLATE.get());
-                        output.accept(ModItems.HORSE_RIB.get());
-                        output.accept(ModItems.HORSE_ROUND.get());
-                        output.accept(ModItems.HORSE_RUMP.get());
-                        output.accept(ModItems.HORSE_SHOULDER.get());
+                        output.accept(ModItems.RAW_HORSE_CARCASS.get());
+                        output.accept(ModItems.RAW_HORSE_BREAST.get());
+                        output.accept(ModItems.RAW_HORSE_FLANK.get());
+                        output.accept(ModItems.RAW_HORSE_LEG.get());
+                        output.accept(ModItems.RAW_HORSE_LOIN.get());
+                        output.accept(ModItems.RAW_HORSE_PLATE.get());
+                        output.accept(ModItems.RAW_HORSE_RIB.get());
+                        output.accept(ModItems.RAW_HORSE_ROUND.get());
+                        output.accept(ModItems.RAW_HORSE_RUMP.get());
+                        output.accept(ModItems.RAW_HORSE_SHOULDER.get());
 
                         //Frog
-                        output.accept(ModItems.FROG_CARCASS.get());
-                        output.accept(ModItems.FROG_LEGS.get());
+                        output.accept(ModItems.RAW_FROG_CARCASS.get());
+                        output.accept(ModItems.RAW_FROG_LEGS.get());
 
                         //Goat
-                        output.accept(ModItems.GOAT_CARCASS.get());
-                        output.accept(ModItems.GOAT_BREAST.get());
-                        output.accept(ModItems.GOAT_FLANK.get());
-                        output.accept(ModItems.GOAT_LEG.get());
-                        output.accept(ModItems.GOAT_LOIN.get());
-                        output.accept(ModItems.GOAT_NECK.get());
-                        output.accept(ModItems.GOAT_RACK.get());
-                        output.accept(ModItems.GOAT_SHANK.get());
-                        output.accept(ModItems.GOAT_SHOULDER.get());
+                        output.accept(ModItems.RAW_GOAT_CARCASS.get());
+                        output.accept(ModItems.RAW_GOAT_BREAST.get());
+                        output.accept(ModItems.RAW_GOAT_FLANK.get());
+                        output.accept(ModItems.RAW_GOAT_LEG.get());
+                        output.accept(ModItems.RAW_GOAT_LOIN.get());
+                        output.accept(ModItems.RAW_GOAT_NECK.get());
+                        output.accept(ModItems.RAW_GOAT_RACK.get());
+                        output.accept(ModItems.RAW_GOAT_SHANK.get());
+                        output.accept(ModItems.RAW_GOAT_SHOULDER.get());
 
                         //Squid
-                        output.accept(ModItems.SQUID_CARCASS.get());
-                        output.accept(ModItems.SQUID_INK.get());
-                        output.accept(ModItems.SQUID_MANTLE.get());
-                        output.accept(ModItems.SQUID_TENTACLES.get());
+                        output.accept(ModItems.RAW_SQUID_CARCASS.get());
+                        output.accept(ModItems.RAW_SQUID_INK.get());
+                        output.accept(ModItems.RAW_SQUID_MANTLE.get());
+                        output.accept(ModItems.RAW_SQUID_TENTACLES.get());
 
                         //Turtle
-                        output.accept(ModItems.TURTLE_CARCASS.get());
-                        output.accept(ModItems.TURTLE_BACK.get());
-                        output.accept(ModItems.TURTLE_LEG.get());
-                        output.accept(ModItems.TURTLE_NECK.get());
-                        output.accept(ModItems.TURTLE_TAIL.get());
+                        output.accept(ModItems.RAW_TURTLE_CARCASS.get());
+                        output.accept(ModItems.RAW_TURTLE_BACK.get());
+                        output.accept(ModItems.RAW_TURTLE_LEG.get());
+                        output.accept(ModItems.RAW_TURTLE_NECK.get());
+                        output.accept(ModItems.RAW_TURTLE_TAIL.get());
 
                     }).build());
 

@@ -6,5 +6,5 @@
       "loot_table_id": "minecraft:entities/turtle"
     }
   ],
-  "item": "megalosaio:turtle_carcass"
+  "item": "megalosaio:raw_turtle_carcass"
 }

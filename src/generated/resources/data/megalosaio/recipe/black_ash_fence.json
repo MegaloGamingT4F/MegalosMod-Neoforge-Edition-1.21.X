@@ -3,12 +3,8 @@
   "category": "misc",
   "group": "black_ash",
   "key": {
-    "#": {
-      "item": "minecraft:stick"
-    },
-    "W": {
-      "item": "megalosaio:black_ash_planks"
-    }
+    "#": "minecraft:stick",
+    "W": "megalosaio:black_ash_planks"
   },
   "pattern": [
     "W#W",

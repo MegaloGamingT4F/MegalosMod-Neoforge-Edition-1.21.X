@@ -3,9 +3,7 @@
   "category": "redstone",
   "group": "maple_sycamore",
   "key": {
-    "#": {
-      "item": "megalosaio:maple_sycamore_planks"
-    }
+    "#": "megalosaio:maple_sycamore_planks"
   },
   "pattern": [
     "##",

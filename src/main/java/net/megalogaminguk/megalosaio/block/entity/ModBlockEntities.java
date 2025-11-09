@@ -14,12 +14,12 @@ public class ModBlockEntities {
             DeferredRegister.create(BuiltInRegistries.BLOCK_ENTITY_TYPE, MegalosAIO.MOD_ID);
 
     public static final Supplier<BlockEntityType<PedestalBlockEntity>> PEDESTAL_BE =
-            BLOCK_ENTITIES.register("pedestal_be", () -> BlockEntityType.Builder.of(
-                    PedestalBlockEntity::new, ModBlocks.PEDESTAL.get()).build(null));
+            BLOCK_ENTITIES.register("pedestal_be", () -> new BlockEntityType<>(
+                    PedestalBlockEntity::new, ModBlocks.PEDESTAL.get()));
 
     public static final Supplier<BlockEntityType<MetallurgicFurnaceBlockEntity>> METALLURGIC_FURNACE_BE =
-            BLOCK_ENTITIES.register("metallurgic_furnace_be", () -> BlockEntityType.Builder.of(
-                    MetallurgicFurnaceBlockEntity::new, ModBlocks.METALLURGIC_FURNACE.get()).build(null));
+            BLOCK_ENTITIES.register("metallurgic_furnace_be", () -> new BlockEntityType<>(
+                    MetallurgicFurnaceBlockEntity::new, ModBlocks.METALLURGIC_FURNACE.get()));
 
     public static void register(IEventBus eventBus) {
         BLOCK_ENTITIES.register(eventBus);

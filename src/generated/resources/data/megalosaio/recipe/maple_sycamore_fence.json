@@ -3,12 +3,8 @@
   "category": "misc",
   "group": "maple_sycamore",
   "key": {
-    "#": {
-      "item": "minecraft:stick"
-    },
-    "W": {
-      "item": "megalosaio:maple_sycamore_planks"
-    }
+    "#": "minecraft:stick",
+    "W": "megalosaio:maple_sycamore_planks"
   },
   "pattern": [
     "W#W",
